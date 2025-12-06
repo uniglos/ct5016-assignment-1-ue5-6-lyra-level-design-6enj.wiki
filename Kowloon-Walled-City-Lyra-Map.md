@@ -7,6 +7,6 @@ For theme of my level I chose Kowloon Walled City. I chose this theme because I 
 I created this node map to help visualise how I want my map to be laid out. The part of the city I've based it on was the central courtyard and the immediate surrounding area. The shapes are the main play spaces and then the lines are where these spaces will be connected. I think the biggest short coming with this node map is that it fails to communicate the vertically I intend to add to the map and how that will be connected.
 
 <img width="1289" height="723" alt="Capture" src="https://github.com/user-attachments/assets/c596ee38-2d49-45d2-b68c-e0293dfe8054" />
-<img width="1289" height="723" alt="Capture" src="https://github.com/user-attachments/assets/9dcd93d0-5946-44f2-a0fe-07ed4d7df361" />
+<img width="1268" height="695" alt="Capture1" src="https://github.com/user-attachments/assets/55732507-7b45-4e54-978e-601a060d088f" />
 <img width="1263" height="724" alt="Capture2" src="https://github.com/user-attachments/assets/346d9e61-46f9-48f1-b3af-3a08f7232dfa" />
 <img width="1270" height="722" alt="Capture3" src="https://github.com/user-attachments/assets/19570524-8960-4f8f-ad82-1571b58eae8d" />
