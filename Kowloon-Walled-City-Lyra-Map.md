@@ -4,7 +4,7 @@ For theme of my level I chose Kowloon Walled City. I chose this theme because I 
 
 ![Kowloon_Walled_City_-_1989_Aerial](https://github.com/user-attachments/assets/67c759c0-2b1b-46fb-a4db-17e19d1495b9)
 
-Kowloon Walled City was a slum that was slowly built up over the years in a legal no mans land in China.
+Kowloon Walled City was a slum that was slowly built up over the years in a legal no mans land in China. The city traces it's origins back to a small Chinese fort built in 1662.
 
 <img width="1334" height="743" alt="image" src="https://github.com/user-attachments/assets/30076785-bde4-41c1-bd74-479d522d2dcd" />
 
