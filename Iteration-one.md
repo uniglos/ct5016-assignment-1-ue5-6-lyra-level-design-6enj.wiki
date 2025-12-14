@@ -4,5 +4,5 @@ This room here over looks the the courtyard here is where I intend to have the s
 <img width="1820" height="988" alt="idk yet" src="https://github.com/user-attachments/assets/af71105c-96ad-4c48-a48d-be73cea1f751" />
 This is my favret areas in the level. It still has a long way to go before it's finished but so far I'm liking it a lot. Out of everywhere in the level I think this one is the most like the reference mitral of halo and the pictures of the city. When making it I wanted another area more open area like the market. 
 I used this image for insporation speficly the bokeny.
-![fetchimage](https://github.com/user-attachments/assets/be1c7e32-8e2f-4a1f-bcc0-3a8440988f80)
+![fetchimage](https://github.com/user-attachments/assets/be1c7e32-8e2f-4a1f-bcc0-3a8440988f80) 
 How I want to exspand on this in the future is by making it better connected to the rest of the level.
