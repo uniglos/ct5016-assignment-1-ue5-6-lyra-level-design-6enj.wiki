@@ -1,5 +1,3 @@
-Welcome to the ct5016-assignment-1-ue5-6-lyra-level-design-6enj wiki!
-
 For the theme of my level I chose Kowloon Walled City. I chose this theme because I wanted my map to be based off a real world location to make it stand out from the other maps being made by my classmates. I figured that most people would base there levels on a fictional place. 
 
 ![Kowloon_Walled_City_-_1989_Aerial](https://github.com/user-attachments/assets/67c759c0-2b1b-46fb-a4db-17e19d1495b9)
