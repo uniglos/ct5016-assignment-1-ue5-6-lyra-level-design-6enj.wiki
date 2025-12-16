@@ -5,4 +5,5 @@ I desided that the market was the best exsiting part of my level to rework to fi
 <img width="1049" height="466" alt="worse thing I&#39;ve ever cooked up" src="https://github.com/user-attachments/assets/0dcb877b-b00e-477b-9c5e-81171b5dc0b4" />
 The maps still in a very unfinished state after the playtest I realised that I had left two player spawns outside of the intedned play space and there couple different ways to access it. This is refeted in some of the feedback I got. Over the feedback was positive the mean score it got was a seven out of ten. Some of suprizerd me like for example people real enjoyed the upped movement speed and didn't want the dash removed. When ask if they found the map disorenting 64% of players responded that they did to address this I'm going to use coloured lights to inderkate what side of the map that are on.
 
-[spreadsheet of form answers]<https://docs.google.com/spreadsheets/d/15UTbNIlwyFLPt_r8x0twC8ZGVHYsJ6BtprxqXxpGOEU/edit?usp=sharing>
+spreadsheet of form answers
+<https://docs.google.com/spreadsheets/d/15UTbNIlwyFLPt_r8x0twC8ZGVHYsJ6BtprxqXxpGOEU/edit?usp=sharing>
