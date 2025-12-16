@@ -1,4 +1,5 @@
 To start the third iteration of my map I made the desion that I needed to kill my darlin and remove this part of the map. It is my personal favret part of the map however I just don't think it flows well with this current iteration.
 <img width="1820" height="988" alt="idk yet" src="https://github.com/user-attachments/assets/40a1c6fe-8476-44fb-beb0-cd4f5df02a48" />
 <img width="673" height="632" alt="coridoor" src="https://github.com/user-attachments/assets/1dc28df4-0d71-4b47-a8e3-133bb3d683e0" />
-It ordely started life as another floor on above the market to help with map flow and add way for player to loop round the map without having to stop and turn around. But as June ponited out it doesn't make much sense to add a whole new area that'll go untested and on top of that doubly dosn't make sense 
+
+It ordely started life as another floor on above the market to help with map flow and add way for player to loop round the map without having to stop and turn around. But as June pointed out it doesn't make much sense to add a whole new area that'll go untested and on top of that doubly doesn't make sense based off the feed back I got saying the level was already a good size. 
